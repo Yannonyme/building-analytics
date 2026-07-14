@@ -1,0 +1,52 @@
+[project]
+name = "building-analytics"
+version = "0.1.0-alpha"
+description = "Open-source physics engine for residential building analysis."
+readme = "README.md"
+requires-python = ">=3.13"
+license = { text = "MPL-2.0" }
+
+authors = [
+    { name = "Yann Venet" }
+]
+
+keywords = [
+    "building",
+    "energy",
+    "thermal",
+    "physics",
+    "home-assistant",
+    "hvac"
+]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+    "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)",
+    "Topic :: Scientific/Engineering"
+]
+
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Yannonyme/building-analytics"
+Repository = "https://github.com/Yannonyme/building-analytics"
+Issues = "https://github.com/Yannonyme/building-analytics/issues"
+
+[project.scripts]
+building-analytics = "building_analytics:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-cov",
+    "ruff",
+    "mypy",
+    "mkdocs",
+    "mkdocs-material",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.26,<0.12.0"]
+build-backend = "uv_build"
